@@ -1,0 +1,11 @@
+# Compiled binaries
+main
+*.o
+*.out
+*.exe
+
+# macOS debug symbols
+*.dSYM/
+
+# macOS metadata
+.DS_Store
